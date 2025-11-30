@@ -35,6 +35,9 @@ This project uses deep learning to automatically detect small-scale landslides f
   
   This project extracts RGB channels for model training
 
+  **Download dataset from :**
+      https://drive.google.com/drive/folders/13MB5rGvk8HqxO0U0nye7UFQJ361mPcWP?usp=sharing
+
 **🚀 Features**
 
   Upload JPG / PNG images
